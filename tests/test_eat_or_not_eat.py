@@ -1,11 +1,11 @@
 import pytest
 
 def is_eat(food):
-    food = [
+    good_food = [
         "apple", "meat", "salad", "potato", "banana", "strawberry",
         "blueberry", "pumpkin", "fish"
     ]
-    return food in is_eat
+    return food in good_food
 
 @pytest.mark.parametrize("food, expected", [
     ("apple", True),
